@@ -17,11 +17,11 @@
 
 ## Acknowledgements
 
-Contains software that is (C) 2010 Ning, Inc.
+Derived from the maven-duplicate-finder-plugin 
 
-Licensed under the Apache License v 2.0.
+Copyright (C) 2010 Ning, Inc., licensed under the Apache License v2.0.
 
 ## License
 
-Licensed under the Apache License v 2.0.
+Licensed under the Apache License v2.0.
 
