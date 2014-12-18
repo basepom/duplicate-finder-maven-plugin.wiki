@@ -22,9 +22,9 @@ The plugin has two goals:
 The duplicate-finder plugins supports a number of configuration settings.
 
 * [Simple configuration options](Options)
-* [Exceptions](Exceptions)
-* [Ignored Dependencies](Ignored Dependencies)
-* [Results file options]
+* [Exceptions]
+* [Ignoring dependencies and resources](IgnoredDependencies)
+* [Results file options](ResultsFile)
 
 ```xml
 <build>

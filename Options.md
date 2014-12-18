@@ -1,50 +1,35 @@
-Simple options that control the behavior of the plugin:
+## Simple options
 
-### printEqualFiles
+These options control aspects of the plugin execution.
 
-Report files that exist multiple times on the classpath even if their
-SHA256 hash is equal.
+```xml
+<configuration>
+    <skip>false</skip>
+    <quiet>false</quiet>
+    <checkCompileClasspath>true</checkCompileClasspath>
+    <checkRuntimeClasspath>true</checkRuntimeClasspath>
+    <checkTestClasspath>true</checkTestClasspath>
+    <failBuildInCaseOfDifferentContentConflict>false</failBuildInCaseOfDifferentContentConflict>
+    <failBuildInCaseOfEqualContentConflict>false</failBuildInCaseOfEqualContentConflict>
+    <failBuildInCaseOfConflict>false</failBuildInCaseOfConflict>
+    <printEqualFiles>false</printEqualFiles>
+    <useDefaultResourceIgnoreList>true</useDefaultResourceIgnoreList>
+    <preferLocal>true</preferLocal>
+</configuration>
+```
 
-Default: **false**
+### skip
 
-### failBuildInCaseOfDifferentContentConflict
-
-Fail the build if any class or resource on the class path is duplicate
-and their SHA256 hash is different.
-
-Default: **false**
-
-### failBuildInCaseOfEqualContentConflict
-
-Fail the build if any class or resource on the class path is duplicate
-and their SHA256 hash is equal. Setting this flag to **true** also
-reports any equal file equivalent to `printEqualFile`.
-
-Default: **false**
-
-### failBuildInCaseOfConflict
-
-Fail the build if any class or resource on the class path is duplicate
-and their SHA256 hash is different.
+Skips the plugin execution completely. No other option is evaluated.
 
 Default: **false**
 
-### useDefaultResourceIgnoreList
+### quiet
 
-Ignore set of resources on the classpath which tend to be duplicates
-all the time. The following regular expressions are matched:
+Reduces the amount of output that the plugin generates. Only errors
+and warnings are reported.
 
-* `^META-INF/.*`
-* `^OSGI-INF/.*`
-* `^licenses/.*`
-* `.*license(\.txt)?$`
-* `.*notice(\.txt)?$`
-* `.*readme(\.txt)?$`
-* `.*third-party(\.txt)?$`
-* `.*package\.html$`
-* `.*overview\.html$`
-
-Default: **true**
+Default: **false**
 
 ### checkCompileClasspath
 
@@ -68,18 +53,51 @@ dependencies in any maven scopes.
 
 Default: **true**
 
-### skip
+### failBuildInCaseOfDifferentContentConflict
 
-Skips the plugin execution completely. No other option is evaluated.
+Fail the build if any class or resource on the class path is duplicate
+and their SHA256 hash is different.
+
+Default: **false**
+
+### failBuildInCaseOfEqualContentConflict
+
+Fail the build if any class or resource on the class path is duplicate
+and their SHA256 hash is equal. Setting this flag to **true** also
+reports any equal file equivalent to `printEqualFile`.
 
 Default: **false**
 
-### quiet
+### failBuildInCaseOfConflict
 
-Reduces the amount of output that the plugin generates. Only errors
-and warnings are reported.
+Fail the build if any class or resource on the class path is duplicate
+and their SHA256 hash is different.
 
 Default: **false**
+
+### printEqualFiles
+
+Report files that exist multiple times on the classpath even if their
+SHA256 hash is equal.
+
+Default: **false**
+
+### useDefaultResourceIgnoreList
+
+Ignore set of resources on the classpath which tend to be duplicates
+all the time. The following regular expressions are matched:
+
+* `^META-INF/.*`
+* `^OSGI-INF/.*`
+* `^licenses/.*`
+* `.*license(\.txt)?$`
+* `.*notice(\.txt)?$`
+* `.*readme(\.txt)?$`
+* `.*third-party(\.txt)?$`
+* `.*package\.html$`
+* `.*overview\.html$`
+
+Default: **true**
 
 ### preferLocal
 
