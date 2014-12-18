@@ -4,7 +4,7 @@ Eliminating any duplicates from the class path improves the stability of a maven
 
 ## About
 
-This plugin is a friendly fork (same main authors) of the [Ning maven-duplicate-finder plugin](https://github.com/ning/maven-duplicate-finder-plugin). It is mostly configuration compatible to the ning plugin; the only change required is the group and artifact id of the plugin itself.
+This plugin is a friendly fork (same [main authors](Authors)) of the [Ning maven-duplicate-finder plugin](https://github.com/ning/maven-duplicate-finder-plugin). It is mostly configuration compatible to the ning plugin; the only change required is the group and artifact id of the plugin itself.
 
 ## Requirements
 
