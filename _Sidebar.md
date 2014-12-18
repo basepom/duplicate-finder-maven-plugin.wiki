@@ -1,6 +1,6 @@
 * [Home](Home)
-** Configuration
-*** [Simple configuration options](Simple Options)
+  * Configuration
+    * [Simple configuration options](Simple Options)
 * [Authors](AUTHORS)
 
 ---
