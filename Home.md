@@ -22,8 +22,8 @@ The plugin has two goals:
 The duplicate-finder plugins supports a number of configuration settings.
 
 * [Simple configuration options](Options)
-* [Exceptions]
-* [Ignored Dependencies]
+* [Exceptions](Exceptions)
+* [Ignored Dependencies](Ignored Dependencies)
 * [Results file options]
 
 ```xml
