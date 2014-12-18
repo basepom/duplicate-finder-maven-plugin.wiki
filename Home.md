@@ -19,6 +19,13 @@ The plugin has two goals:
 
 ## Configuration overview
 
+The duplicate-finder plugins supports a number of configuration settings.
+
+* [Simple configuration options](Options)
+* [Exceptions]
+* [Ignored Dependencies]
+* [Results file options]
+
 ```xml
 <build>
     <plugins>
@@ -65,7 +72,7 @@ The plugin has two goals:
                                 <classifier>...</classifier>
                             </dependency>
                             ...
-                        <conflictingDependencies>
+                        </conflictingDependencies>
                         <resourcePatterns>
                             <resourcePattern>...</resourcePattern>
                         </resourcePatterns>
@@ -78,7 +85,8 @@ The plugin has two goals:
                         <resources>
                             <resource>...</resource>
                         </resources>
-                </conflictingDependencies>
+                    </exception>
+                </exceptions>
                 <ignoredDependencies>
                     <dependency>
                         <artifactId>...</artifactId>
