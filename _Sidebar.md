@@ -1,4 +1,4 @@
-* [Introduction](Home)
+* [Introduction](Introduction)
 * [Authors](AUTHORS)
 
 ---
