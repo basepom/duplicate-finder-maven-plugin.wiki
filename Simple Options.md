@@ -1,5 +1,3 @@
-## Simple options
-
 These options control aspects of the plugin execution.
 
 ```xml
