@@ -22,7 +22,7 @@ The plugin has two goals:
 The duplicate-finder plugins supports a number of configuration settings.
 
 * [Simple configuration options](Options)
-* (Exceptions)
+* [Exceptions]
 * [Ignored Dependencies]
 * [Results file options]
 
