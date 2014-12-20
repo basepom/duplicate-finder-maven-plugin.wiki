@@ -1,6 +1,7 @@
 * [Home](Home)
   * Configuration
     * [Simple configuration options](Simple Options)
+    * [Classpath Exceptions](Classpath Exceptions)
 * [Authors](AUTHORS)
 
 ---

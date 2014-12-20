@@ -1,4 +1,4 @@
-A maven plugin to find and flag duplicate classes and resources on the java class path.
+A maven plugin to find and flag duplicate and conflicting classes and resources on the java class path.
 
 Eliminating any duplicates from the class path improves the stability of a maven build and makes the runtime behavior deterministic. Exposing duplicates will expose possible problems or conflicts with dependencies in a project.
 
@@ -19,12 +19,7 @@ The plugin has two goals:
 
 ## Configuration overview
 
-The duplicate-finder plugins supports a number of configuration settings.
-
-* [Simple configuration options](Simple Options)
-* [Classpath Exceptions](Classpath Exceptions)
-* [Ignoring dependencies and resources](IgnoredDependencies)
-* [Results file options](ResultsFile)
+The duplicate-finder plugins supports a number of configuration settings:
 
 ```xml
 <build>
@@ -62,20 +57,17 @@ The duplicate-finder plugins supports a number of configuration settings.
                 </ignoredResources>
                 <exceptions>
                     <exception>
+                        <currentProject>false</currentProject>
                         <conflictingDependencies>
                             <dependency>
                                 <artifactId>...</artifactId>
                                 <groupId>...</groupId>
                                 <version>...</version>
-                                <versionRange>...</versionRange>
                                 <type>...</type>
                                 <classifier>...</classifier>
                             </dependency>
                             ...
                         </conflictingDependencies>
-                        <resourcePatterns>
-                            <resourcePattern>...</resourcePattern>
-                        </resourcePatterns>
                         <classes>
                             <class>...</class>
                         </classes>
@@ -85,6 +77,9 @@ The duplicate-finder plugins supports a number of configuration settings.
                         <resources>
                             <resource>...</resource>
                         </resources>
+                        <resourcePatterns>
+                            <resourcePattern>...</resourcePattern>
+                        </resourcePatterns>
                     </exception>
                 </exceptions>
                 <ignoredDependencies>
@@ -92,7 +87,6 @@ The duplicate-finder plugins supports a number of configuration settings.
                         <artifactId>...</artifactId>
                         <groupId>...</groupId>
                         <version>...</version>
-                        <versionRange>...</versionRange>
                         <type>...</type>
                         <classifier>...</classifier>
                     </dependency>
@@ -102,4 +96,11 @@ The duplicate-finder plugins supports a number of configuration settings.
     </plugins>
 </build>
 ```
+
+* [Simple configuration options](Simple Options)
+* [Classpath Exceptions](Classpath Exceptions)
+* [Ignoring dependencies and resources](Ignored Dependencies)
+* [Results file options](Results File)
+
+* [Default excludes](Default Excludes)
 
