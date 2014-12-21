@@ -103,7 +103,7 @@ dependency and everything that is related to it from the duplication
 check. Usually, these dependencies are also in a non-standard scope
 (such as `provided` or `system`).
 
-**Warning!** Globally excluding a dependency may make the duplicate
+**Warning!** Excluding a dependency globally may make the duplicate
   finder check pass. It will not, however, fix the underlying cause
   for the failure. Ignoring duplicate dependencies can and almost
   always will lead to hard-to-debug runtime problems such as
