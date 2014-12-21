@@ -44,25 +44,25 @@ Within the plugin configuration, one or more exceptions can be listed
 in the `<exceptions>` element. Each exception is applied to all
 classpath scopes (compile, runtime and test).
 
-Each exception lists at least two conflicting dependencies and the
-conflicting classes, packages or resources. Any conflict covered by an
-exception will not be reported or fail the build.
+Each exception lists conflicting dependencies and optionally the
+specific conflicting classes, packages or resources. Any conflict
+covered by an exception will not be reported or fail the build.
 
-If an exception only contains a `conflictingDependencies` section (no
+If an exception only contains a `conflictingDependencies` element (no
 `classes`, `packages`, `resources` or `resourcePatterns`), *any*
 duplicate between all the listed dependencies is ignored. If any of
-these sections is present, *only* the listed classes or resources will
+these elements is present, *only* the listed classes or resources will
 be ignored.
 
-**Warning** The presence of any of these section will turn off the
-  "match-all" behavior of an exception. Especially the presence of a
-  `classes` or `packages` section will also turn off the wild card
+**Warning!** The presence of any of these elements will turn off the
+  wildcard behavior of an exception. Especially the presence of a
+  `classes` or `packages` element will also turn off the wildcard
   behavior for resources and the presence of a `resources` or
-  `resourcePatterns` section will turn off the wild card behavior for
+  `resourcePatterns` element will turn off the wildcard behavior for
   classes. This was undefined in previous versions of the duplicate
   finder plugin.
 
-#### `conflictingDependencies`
+#### The `conflictingDependencies` element
 
 The `conflictingDependencies` lists the artifacts considered for an
 exclusion. Each `dependency` can be fully or partially defined. The
@@ -278,11 +278,11 @@ while any other conflict will still be flagged correctly.
 
 #### Excluding class elements: `classes` and `packages`
 
-The `classes` and `packages` sections control which classes are
+The `classes` and `packages` elements control which classes are
 ignored by the duplicate finder plugin when determining conflicts.
 
 Specific classes are listed as fully-qualified names in the `classes`
-section and full packages are listed in the `packages` section. Any
+element and full packages are listed in the `packages` element. Any
 package listed will match any class in that package *and any
 sub-package*. This is a very powerful mechanism and it should be used
 with care.
@@ -340,19 +340,19 @@ Exclude a package that was copied into a jar:
 
 #### Excluding resources: `resources` and `resourcePatterns`
 
-The `resources` and `resourcePatterns` sections control which
-resources are ignored. Similar to the class exclusion sections
+The `resources` and `resourcePatterns` elements control which
+resources are ignored. Similar to the class exclusion elements
 `classes` and `packages`, `resource` controls the exclusion of a
 single resource element and `resourcePatterns` can match one or many
 resources.
 
 A specific resource is listed with its full path in the `resources`
-section. Any resource listed should be fully qualfied and start with a
+element. Any resource listed should be fully qualfied and start with a
 '/'. For backwards compatibility, relative resource names (without a
 leading '/') are accepted but internally treated like absolute
 resource names.
 
-The `resourcePatterns` section accepts any standard Java regular
+The `resourcePatterns` element accepts any standard Java regular
 expression. Resource names are matched against these expressions. If
 relative matching is not desired, a pattern must be anchored with
 either a a start anchor (`^`) or an end anchor ('$').
