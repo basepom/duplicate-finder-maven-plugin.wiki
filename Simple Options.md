@@ -11,7 +11,6 @@ These options control aspects of the plugin execution.
     <failBuildInCaseOfEqualContentConflict>false</failBuildInCaseOfEqualContentConflict>
     <failBuildInCaseOfConflict>false</failBuildInCaseOfConflict>
     <printEqualFiles>false</printEqualFiles>
-    <useDefaultResourceIgnoreList>true</useDefaultResourceIgnoreList>
     <preferLocal>true</preferLocal>
 </configuration>
 ```
@@ -79,23 +78,6 @@ Report files that exist multiple times on the classpath even if their
 SHA256 hash is equal.
 
 Default: **false**
-
-### useDefaultResourceIgnoreList
-
-Ignore set of resources on the classpath which tend to be duplicates
-all the time. The following regular expressions are matched:
-
-* `^META-INF/.*`
-* `^OSGI-INF/.*`
-* `^licenses/.*`
-* `.*license(\.txt)?$`
-* `.*notice(\.txt)?$`
-* `.*readme(\.txt)?$`
-* `.*third-party(\.txt)?$`
-* `.*package\.html$`
-* `.*overview\.html$`
-
-Default: **true**
 
 ### preferLocal
 

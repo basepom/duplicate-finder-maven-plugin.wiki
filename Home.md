@@ -42,7 +42,6 @@ The duplicate-finder plugins supports a number of configuration settings:
                 <failBuildInCaseOfDifferentContentConflict>false</failBuildInCaseOfDifferentContentConflict>
                 <failBuildInCaseOfEqualContentConflict>false</failBuildInCaseOfEqualContentConflict>
                 <failBuildInCaseOfConflict>false</failBuildInCaseOfConflict>
-                <useDefaultResourceIgnoreList>true</useDefaultResourceIgnoreList>
                 <checkCompileClasspath>true</checkCompileClasspath>
                 <checkRuntimeClasspath>true</checkRuntimeClasspath>
                 <checkTestClasspath>true</checkTestClasspath>
@@ -52,9 +51,6 @@ The duplicate-finder plugins supports a number of configuration settings:
                 <useResultFile>true</useResultFile>
                 <resultFileMinClasspathCount>2</resultFileMinClasspathCount>
                 <resultFile>${project.build.directory}/duplicate-finder-result.xml</resultFile>
-                <ignoredResources>
-                    <ignoredResource>...</ignoredResource>
-                </ignoredResources>
                 <exceptions>
                     <exception>
                         <currentProject>false</currentProject>
@@ -82,6 +78,9 @@ The duplicate-finder plugins supports a number of configuration settings:
                         </resourcePatterns>
                     </exception>
                 </exceptions>
+                <ignoredResourcePatterns>
+                    <ignoredResourcePattern>...</ignoredResourcePattern>
+                </ignoredResourcePatterns>
                 <ignoredDependencies>
                     <dependency>
                         <artifactId>...</artifactId>
@@ -91,6 +90,9 @@ The duplicate-finder plugins supports a number of configuration settings:
                         <classifier>...</classifier>
                     </dependency>
                 </ignoredDependencies>
+                <ignoredResources>
+                    <ignoredResource>...</ignoredResource>
+                </ignoredResources>
             </configuration>
         </plugin>
     </plugins>

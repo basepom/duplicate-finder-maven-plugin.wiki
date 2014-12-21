@@ -6,6 +6,7 @@ other classpath elements.
 The duplicate finder plugin allows listing and excluding these
 conflicts.
 
+
 ```xml
 <configuration>
     <exceptions>
@@ -64,74 +65,22 @@ be ignored.
 
 #### The `conflictingDependencies` element
 
-This element lists the artifacts considered for an exception. Each
-`dependency` can be fully or partially defined. The following elements
-can be present within a `dependency` element:
-
-* `artifactId` - **required**. The artifact id for the dependency.
-* `groupId` - **required**. The group id for the dependency.
-* `version` - **optional**. Can be a single version or a version
-  range. Dependency version ranges are
-  [described in depth](http://books.sonatype.com/mvnref-book/reference/pom-relationships-sect-project-dependencies.html#pom-relationships-sect-version-ranges)
-  in the Sonatype Maven reference. If no version is given, any version
-  matches.
-* `type` - **optional**. Defines the type of dependency matching. If
-  no type is given, this defaults to 'jar'. If the type `test-jar` is
-  used, it is equivalent to using the type `jar` with the `tests`
-  classifier.
-* `classifier` - **optional**. Defines the dependency classifier. A
-  classifier is only very seldom used; the most common use case is
-  `tests` for a dependency containing the unit tests for an artifact.
-
-##### Examples
-
-Matching any version of `commons-lang:commons-lang`:
-
-```xml
-<dependency>
-    <groupId>commons-lang</groupId>
-    <artifactId>commons-lang</artifactId>
-</dependency>
-```
-
-Matching any version of `commons-lang:commons-lang` up to (but
-excluding) 3.0:
-
-```xml
-<dependency>
-    <groupId>commons-lang</groupId>
-    <artifactId>commons-lang</artifactId>
-    <version>(,3.0)</version>
-</dependency>
-```
-
-Match the test classes jar for commons-lang:
-
-```xml
-<dependency>
-    <groupId>commons-lang</groupId>
-    <artifactId>commons-lang</artifactId>
-    <classifier>tests</classifier>
-</dependency>
-```
-
-Match a zip file containing sources for commons-lang:
-
-```xml
-<dependency>
-    <groupId>commons-lang</groupId>
-    <artifactId>commons-lang</artifactId>
-    <classifier>sources</classifier>
-    <type>zip</type>
-</dependency>
-```
+The `conflictingDependencies` section lists all artifacts considered
+for an exception as [`dependency`](Describing Dependencies) elements. Each
+`dependency` can be fully or partially defined.
 
 #### The `currentProject` flag
 
 The `currentProject` flag signals that the current project should be
-added to the exception. Any resource that is duplicate between the
-current project and the listed dependencies will be ignored. It is
-equivalent to having the current project listed as a dependency.
+added to the exception as a dependency. Any resource or class that is
+duplicate between the current project and the listed dependencies will
+be ignored.
+
+The option is equivalent to having the current project listed as a
+dependency in the `conflictingDependencies` section.
+
+If the `conflictingDependencies` section already contains a dependency
+for the current project, the flag has no effect.
 
 **Warning!** This flag can lead to surprising behavior, especially if
   it is used in the root POM of a multi-module build or a parent
