@@ -15,20 +15,20 @@ These options control aspects of the plugin execution.
 </configuration>
 ```
 
-### skip
+### `skip` flag
 
 Skips the plugin execution completely. No other option is evaluated.
 
 Default: **false**
 
-### quiet
+### `quiet` flag
 
 Reduces the amount of output that the plugin generates. Only errors
 and warnings are reported.
 
 Default: **false**
 
-### checkCompileClasspath
+### `checkCompileClasspath` flag
 
 Run the duplicate checker on the **compile** classpath. This includes
 all dependencies in the following maven scopes: `compile`, `provided`,
@@ -36,28 +36,28 @@ all dependencies in the following maven scopes: `compile`, `provided`,
 
 Default: **true**
 
-### checkRuntimeClasspath
+### `checkRuntimeClasspath` flag
 
 Run the duplicate checker on the **runtime** classpath. This includes
 all dependencies in the following maven scopes: `compile`, `runtime`.
 
 Default: **true**
 
-### checkTestClasspath
+### `checkTestClasspath` flag
 
 wRun the duplicate checker on the **test** classpath. This includes all
 dependencies in any maven scopes.
 
 Default: **true**
 
-### failBuildInCaseOfDifferentContentConflict
+### `failBuildInCaseOfDifferentContentConflict` flag
 
 Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is different.
 
 Default: **false**
 
-### failBuildInCaseOfEqualContentConflict
+### `failBuildInCaseOfEqualContentConflict` flag
 
 Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is equal. Setting this flag to **true** also
@@ -65,33 +65,32 @@ reports any equal file equivalent to `printEqualFile`.
 
 Default: **false**
 
-### failBuildInCaseOfConflict
+### `failBuildInCaseOfConflict` flag
 
 Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is different.
 
 Default: **false**
 
-### printEqualFiles
+### `printEqualFiles` flag
 
 Report files that exist multiple times on the classpath even if their
 SHA256 hash is equal.
 
 Default: **false**
 
-### preferLocal
+### `preferLocal` flag
 
-Only relevant for multi-module builds. If set to **true**, the plugin
-will prefer the local builds (`target/classes` and
-`target/test-classes` folders) of other sub-modules in the current
-build over matching artifacts from the local ore remote artifact
-repository.
+This element is only relevant for multi-module builds. If it is set to **true**, 
+the plugin will prefer the local sub-modules (using their `target/classes` and
+`target/test-classes` folders) in the current build over matching artifacts 
+from the local or remote artifact repository.
 
 This is almost always the preferred setting because it ensures that
-the latest (current) build of other submodules is checked. The only
-real use case for setting this flag to false if building each
-submodule separately (not using the multi-module build) and installing
-the resulting artifacts into the local repository.
+the latest (current) build of other sub-modules is checked. The only
+real use case for setting this flag to `false` is when building each
+sub-module separately (not using the full multi-module build) and 
+installing the resulting artifacts into the local repository.
 
 Default: **true**
 
