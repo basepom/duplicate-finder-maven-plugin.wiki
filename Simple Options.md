@@ -52,14 +52,14 @@ Default: **true**
 
 ### failBuildInCaseOfDifferentContentConflict
 
-Fail the build if any class or resource on the class path is duplicate
+Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is different.
 
 Default: **false**
 
 ### failBuildInCaseOfEqualContentConflict
 
-Fail the build if any class or resource on the class path is duplicate
+Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is equal. Setting this flag to **true** also
 reports any equal file equivalent to `printEqualFile`.
 
@@ -67,7 +67,7 @@ Default: **false**
 
 ### failBuildInCaseOfConflict
 
-Fail the build if any class or resource on the class path is duplicate
+Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is different.
 
 Default: **false**

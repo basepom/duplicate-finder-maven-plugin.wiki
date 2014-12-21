@@ -1,6 +1,6 @@
-A maven plugin to find and flag duplicate and conflicting classes and resources on the java class path.
+A maven plugin to find and flag duplicate and conflicting classes and resources on the java classpath.
 
-Eliminating any duplicates from the class path improves the stability of a maven build and makes the runtime behavior deterministic. Exposing duplicates will expose possible problems or conflicts with dependencies in a project.
+Eliminating any duplicates from the classpath improves the stability of a maven build and makes the runtime behavior deterministic. Exposing duplicates will expose possible problems or conflicts with dependencies in a project.
 
 ## About
 
