@@ -42,7 +42,7 @@ These resources are specified as standard Java regular expressions. All patterns
 
 The default resource ignore list contains:
 
-| Regular expression | description |
+| Regular expression | Description |
 | ------------------ | ----------- |
 | `^META-INF/.*`     | matches any resource inside a `META-INF` folder in the classpath hierarchy root. Jars store information in `META-INF` and some resources actually must be on the classpath multiple times (e.g. for the Java Service Provider facility). |
 | `^OSGI-INF/.*`     | matches any resource inside an `OSGI-INF` folder in the classpath hierarchy root. OSGi components store their information in this folder. |
@@ -56,7 +56,7 @@ The default resource ignore list contains:
 
 Default: **true**
 
-**Warning** Setting this element to `false` will result in a significant number of false positives.
+**Warning!** Setting this element to `false` will result in a significant number of false positives.
 
 #### `ignoredResourcePatterns` for global resource exclusion
 
