@@ -52,7 +52,7 @@ This is the most comprehensive check because it includes any maven scope. It is 
 
 Default: **true**
 
-### `failBuildInCaseOfDifferentContentConflict` flag
+### `failBuildInCaseOfDifferentContentConflict`&nbsp;flag
 
 Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is different.
