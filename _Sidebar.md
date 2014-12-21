@@ -2,6 +2,7 @@
   * Configuration
     * [Simple configuration options](Simple Options)
     * [Classpath Exceptions](Classpath Exceptions)
+    * [Ignoring Dependencies and Resources](Ignoring Dependencies and Resources)
 * [Authors](AUTHORS)
 
 ---
