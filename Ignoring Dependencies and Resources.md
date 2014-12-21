@@ -1,5 +1,3 @@
-## Ignoring Dependencies and Resources
-
 The duplicate finder plugin allows global exclusion of dependencies
 and resources on the classpath. Any matching dependcy or resource
 will not be considered duplicate no matter how often it appears on the
