@@ -25,7 +25,7 @@ This feature is very easy to abuse. Please use with care.
 </configuration>
 ```
 
-**Deprecation Information**
+### Deprecation Information
 
 For backwards compatibility to the old Ning plugin, the
 `<ignoredResources>` element is equivalent to
