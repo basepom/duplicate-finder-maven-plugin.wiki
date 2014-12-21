@@ -64,9 +64,9 @@ be ignored.
 
 #### The `conflictingDependencies` element
 
-The `conflictingDependencies` lists the artifacts considered for an
-exclusion. Each `dependency` can be fully or partially defined. The
-following elements can be present within a `dependency` element:
+This element lists the artifacts considered for an exception. Each
+`dependency` can be fully or partially defined. The following elements
+can be present within a `dependency` element:
 
 * `artifactId` - **required**. The artifact id for the dependency.
 * `groupId` - **required**. The group id for the dependency.
@@ -83,7 +83,7 @@ following elements can be present within a `dependency` element:
   classifier is only very seldom used; the most common use case is
   `tests` for a dependency containing the unit tests for an artifact.
 
-##### Examples:
+##### Examples
 
 Matching any version of `commons-lang:commons-lang`:
 
@@ -126,7 +126,7 @@ Match a zip file containing sources for commons-lang:
 </dependency>
 ```
 
-#### `currentProject`
+#### The `currentProject` flag
 
 The `currentProject` flag signals that the current project should be
 added to the exception. Any resource that is duplicate between the
@@ -140,7 +140,7 @@ equivalent to having the current project listed as a dependency.
   executed on a sub-project. It is recommended to use this flag
   specifically in the project POM where conflicts are expected.
 
-##### Example
+##### Examples
 
 In a mult-module build with two sub-projects, sub-project
 `sub-project-a` has a conflict with `commons-lang:commons-lang` and
@@ -196,7 +196,7 @@ would also exclude possible conflicts between `sub-project-a` and
 `commons-lang:commons-lang` even though each probably should have been
 flagged.
 
-A better way to solve this is moving the exclusions to the actual
+A better way to solve this is moving the exceptions to the actual
 sub-project POMs:
 
 Root POM:
@@ -276,7 +276,7 @@ Now, `sub-project-a` will have its conflicts with
 conflicts with `commons-collections:commons-collections` excluded
 while any other conflict will still be flagged correctly.
 
-#### Excluding class elements: `classes` and `packages`
+#### Managing class exceptions with  `classes` and `packages`
 
 The `classes` and `packages` elements control which classes are
 ignored by the duplicate finder plugin when determining conflicts.
@@ -287,7 +287,7 @@ package listed will match any class in that package *and any
 sub-package*. This is a very powerful mechanism and it should be used
 with care.
 
-##### Examples:
+##### Examples
 
 Exclude a set of classes that are copied around into different jars:
 
@@ -338,13 +338,12 @@ Exclude a package that was copied into a jar:
 </exception>
 ```
 
-#### Excluding resources: `resources` and `resourcePatterns`
+#### Manging resource exceptions with `resources` and `resourcePatterns`
 
 The `resources` and `resourcePatterns` elements control which
-resources are ignored. Similar to the class exclusion elements
-`classes` and `packages`, `resource` controls the exclusion of a
-single resource element and `resourcePatterns` can match one or many
-resources.
+resources are ignored. Similar to the class elements `classes` and
+`packages`, `resource` lists single resource elements and
+`resourcePatterns` can match one or many resources.
 
 A specific resource is listed with its full path in the `resources`
 element. Any resource listed should be fully qualfied and start with a
