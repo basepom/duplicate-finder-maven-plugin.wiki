@@ -33,7 +33,7 @@ For backwards compatibility to the old Ning plugin, the
 old element is used. The `<ignoredResources>` pattern will be removed
 with the release of version **1.2.0** of the plugin.
 
-### useDefaultResourceIgnoreList flag
+### `useDefaultResourceIgnoreList` flag
 
 By default, the duplicate finder plugin ignores a set of resources on
 the classpath which tend to be duplicates all the time. 
