@@ -33,7 +33,7 @@ For backwards compatibility to the old Ning plugin, the
 old element is used. The `<ignoredResources>` pattern will be removed
 with the release of version **1.2.0** of the plugin.
 
-### useDefaultResourceIgnoreList
+### useDefaultResourceIgnoreList flag
 
 By default, the duplicate finder plugin ignores a set of resources on
 the classpath which tend to be duplicates all the time. 
@@ -58,7 +58,7 @@ Default: **true**
 
 **Warning** Setting this element to `false` will result in a significant number of false positives.
 
-### Global resource exclusion with `ignoredResourcePatterns`
+### `ignoredResourcePatterns` for global resource exclusion
 
 The `ignoredResourcePatterns` element lists standard Java regular expression patterns that are excluded from the duplicate check. All patterns are treated as case insensitive.
 
@@ -94,7 +94,7 @@ Ignore all log4j and logback configuration resources:
 </configuration>
 ```
 
-### Global dependency exclusion with `ignoreDependencies`
+### `ignoreDependencies` for global dependency exclusion
 
 Sometimes, a dependency is hopeless. It may drag in a large number of
 duplicates or it may not have been written to any given standard. For
