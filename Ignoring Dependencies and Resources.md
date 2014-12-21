@@ -1,10 +1,8 @@
 The duplicate finder plugin allows global exclusion of dependencies
-and resources on the classpath. Any matching dependcy or resource
-will not be considered duplicate no matter how often it appears on the
-classpath.
+and resources. Any matching dependency or resource will not be considered 
+duplicate, no matter how often it appears on the classpath.
 
-This is a very powerful feature and it is very easy to abuse. Please
-use with care.
+This feature is very easy to abuse. Please use with care.
 
 ```xml
 <configuration>
