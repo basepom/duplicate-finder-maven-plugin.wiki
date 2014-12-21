@@ -30,7 +30,7 @@ Default: **false**
 
 ### `checkCompileClasspath` flag
 
-Run the duplicate checker on the **compile** classpath. This includes
+Check the **compile** classpath for duplicates. This includes
 all dependencies in the following maven scopes: `compile`, `provided`,
 `system`.
 
@@ -38,15 +38,17 @@ Default: **true**
 
 ### `checkRuntimeClasspath` flag
 
-Run the duplicate checker on the **runtime** classpath. This includes
+Check the **runtime** classpath for duplicates. This includes
 all dependencies in the following maven scopes: `compile`, `runtime`.
 
 Default: **true**
 
 ### `checkTestClasspath` flag
 
-wRun the duplicate checker on the **test** classpath. This includes all
+Check the **test** classpath for duplicates. This includes all
 dependencies in any maven scopes.
+
+This is the most comprehensive check because it includes any maven scope. It is very rare to have duplicates on the `runtime` or `compile` classpath and not on the `test` classpath.
 
 Default: **true**
 
