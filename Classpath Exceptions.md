@@ -1,11 +1,10 @@
 Managing exceptions is an important aspect for the duplicate finder
-plugin. Often, third-party dependencies that can not be changed have
+plugin. Often, third-party dependencies, that can not be changed have
 conflicts or include classes and resources that are duplicate with
 other classpath elements.
 
 The duplicate finder plugin allows listing and excluding these
 conflicts.
-
 
 ```xml
 <configuration>
@@ -45,9 +44,10 @@ Within the plugin configuration, one or more exceptions can be listed
 in the `<exceptions>` element. Each exception is applied to all
 classpath scopes (compile, runtime and test).
 
-Each exception lists conflicting dependencies and optionally the
-specific conflicting classes, packages or resources. Any conflict
-covered by an exception will not be reported or fail the build.
+Each exception lists its conflicting dependencies in the `conflictingDependencies`
+element and then optionally the specific conflicting classes and
+resources. Any conflict covered by an exception will not be reported
+or fail the build.
 
 If an exception only contains a `conflictingDependencies` element (no
 `classes`, `packages`, `resources` or `resourcePatterns`), *any*
@@ -65,7 +65,7 @@ be ignored.
 
 #### The `conflictingDependencies` element
 
-The `conflictingDependencies` section lists all artifacts considered
+The `conflictingDependencies` element lists all artifacts considered
 for an exception as [`dependency`](Describing Dependencies) elements. Each
 `dependency` can be fully or partially defined.
 
@@ -77,9 +77,9 @@ duplicate between the current project and the listed dependencies will
 be ignored.
 
 The option is equivalent to having the current project listed as a
-dependency in the `conflictingDependencies` section.
+dependency in the `conflictingDependencies` element.
 
-If the `conflictingDependencies` section already contains a dependency
+If the `conflictingDependencies` element already contains a dependency
 for the current project, the flag has no effect.
 
 **Warning!** This flag can lead to surprising behavior, especially if
@@ -296,14 +296,14 @@ resources are ignored. Similar to the class elements `classes` and
 
 A specific resource is listed with its full path in the `resources`
 element. Any resource listed should be fully qualfied and start with a
-'/'. For backwards compatibility, relative resource names (without a
-leading '/') are accepted but internally treated like absolute
+`/`. For backwards compatibility, relative resource names (without a
+leading `/`) are accepted but internally treated like absolute
 resource names.
 
 The `resourcePatterns` element accepts any standard Java regular
 expression. Resource names are matched against these expressions. If
 relative matching is not desired, a pattern must be anchored with
-either a a start anchor (`^`) or an end anchor ('$').
+either a a start anchor (`^`) or an end anchor (`$`).
 
 ##### Examples
 
