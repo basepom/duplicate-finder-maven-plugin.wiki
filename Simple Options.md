@@ -15,20 +15,20 @@ These options control aspects of the plugin execution.
 </configuration>
 ```
 
-### `skip` flag
+### `skip`
 
 Skips the plugin execution completely. No other option is evaluated.
 
 Default: **false**
 
-### `quiet` flag
+### `quiet`
 
 Reduces the amount of output that the plugin generates. Only errors
 and warnings are reported.
 
 Default: **false**
 
-### `checkCompileClasspath` flag
+### `checkCompileClasspath`
 
 Check the **compile** classpath for duplicates. This includes
 all dependencies in the following maven scopes: `compile`, `provided`,
@@ -36,14 +36,14 @@ all dependencies in the following maven scopes: `compile`, `provided`,
 
 Default: **true**
 
-### `checkRuntimeClasspath` flag
+### `checkRuntimeClasspath`
 
 Check the **runtime** classpath for duplicates. This includes
 all dependencies in the following maven scopes: `compile`, `runtime`.
 
 Default: **true**
 
-### `checkTestClasspath` flag
+### `checkTestClasspath`
 
 Check the **test** classpath for duplicates. This includes all
 dependencies in any maven scopes.
@@ -52,7 +52,7 @@ This is the most comprehensive check because it includes any maven scope. It is 
 
 Default: **true**
 
-### `failBuildInCaseOfDifferentContentConflict`&nbsp;flag
+### `failBuildInCaseOfDifferentContentConflict`1fryy1235
 
 Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is different.
