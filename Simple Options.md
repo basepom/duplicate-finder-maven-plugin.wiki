@@ -52,14 +52,14 @@ This is the most comprehensive check because it includes any maven scope. It is 
 
 Default: **true**
 
-### `failBuildInCaseOfDifferentContentConflict`1fryy1235
+### `failBuildInCaseOfDifferentContentConflict`
 
 Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is different.
 
 Default: **false**
 
-### `failBuildInCaseOfEqualContentConflict` flag
+### `failBuildInCaseOfEqualContentConflict`
 
 Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is equal. Setting this flag to **true** also
@@ -67,21 +67,21 @@ reports any equal file equivalent to `printEqualFile`.
 
 Default: **false**
 
-### `failBuildInCaseOfConflict` flag
+### `failBuildInCaseOfConflict`
 
 Fail the build if any class or resource on the classpath is duplicate
 and their SHA256 hash is different.
 
 Default: **false**
 
-### `printEqualFiles` flag
+### `printEqualFiles`
 
 Report files that exist multiple times on the classpath even if their
 SHA256 hash is equal.
 
 Default: **false**
 
-### `preferLocal` flag
+### `preferLocal`
 
 This element is only relevant for multi-module builds. If it is set to **true**, 
 the plugin will prefer the local sub-modules (using their `target/classes` and
