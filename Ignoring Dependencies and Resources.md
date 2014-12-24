@@ -94,6 +94,7 @@ Ignore all log4j and logback configuration resources:
 </configuration>
 ```
 
+
 #### `ignoreDependencies` for global dependency exclusion
 
 Sometimes, a dependency is hopeless. It may drag in a large number of
@@ -119,3 +120,19 @@ defined.
 
 Each element listed here will be removed from the list of dependencies
 that are checked for duplicates.
+
+##### Example
+
+Remove `org.jruby:jruby-complete` from the duplicate check:
+
+```xml
+<!-- jRuby is hopeless -->
+<configuration>
+    <ignoredDependencies>
+        <dependency>
+            <groupId>org.jruby</groupId>
+            <artifactId>jruby-complete</artifactId>
+        </dependency>
+    </ignoredDependencies>
+</configuration>
+```
