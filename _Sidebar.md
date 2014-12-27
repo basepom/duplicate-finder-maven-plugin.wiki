@@ -3,7 +3,8 @@
     * [Simple configuration options](Simple Options)
     * [Classpath Exceptions](Classpath Exceptions)
     * [Ignoring Dependencies and Resources](Ignoring Dependencies and Resources)
-    * [Results file options](Results file options)
+    * [Result file options](Results file options)
+* [Result file format](Result file format)
 * [Authors](AUTHORS)
 
 ---
