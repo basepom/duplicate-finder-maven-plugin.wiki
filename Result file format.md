@@ -97,7 +97,7 @@ Contains the plugin configuration as attributes. All available configuration opt
 | `printEqualFiles` | boolean | |
 | `preferLocal` | boolean | |
 | `useDefaultResourceIgnoreList` | boolean | |
-| `useResultFile` | boolean | Always `true` |
+| `useResultFile` | boolean | always `true` |
 | `resultFileMinClasspathCount` | integer | |
 | `resultFile` | string | |
 
@@ -118,7 +118,7 @@ Reflects a configured conflicting dependency from the configuration.
 | Attribute name | Type | Notes |
 | -------------- | -----| ----- |
 | `currentProject` | boolean | This is the value of the `currentProject` element from a `conflictingDependency` element in the configuration |
-| `currentProjectIncluded` | boolean | Reflects whether the current project is present in this conflicting dependencies list. As it can be present by either setting the `currentProject` flag or including a matching dependency, this flag is different from the `currentProject` flag. |
+| `currentProjectIncluded` | boolean | Reflects whether the current project is present in this conflicting dependencies list. This can be set by either setting the `currentProject` flag or including a dependency that matches the current project. |
 | `wildcard` | boolean | `true` if this is a wildcard match (no classes, packages, resources or resourcePattern elements defined. |
 
 | Child element name | Function |
