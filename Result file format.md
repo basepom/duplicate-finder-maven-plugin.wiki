@@ -50,7 +50,7 @@ A dependency is written as a single `dependency` element with attributes:
 `dependency` elements may be grouped as a list, in which case the enclosing element may have a different name.
 
 
-### `duplicate-finder-result`
+### `duplicate-finder-result` element
 
 This is the root element.
 
@@ -64,7 +64,9 @@ This is the root element.
 | `configuration`    | Plugin configuration information |
 | `results`          | A list of `result` elements which contain the plugin execution results |
 
-### `duplicate-finder-result.project`
+### `project` element
+
+Full name: `duplicate-finder-result.project`
 
 This element contains basic information about the project.
 
@@ -76,7 +78,9 @@ This element contains basic information about the project.
 | `classifier`   | classifier from the POM | yes |
 | `type`         | type from the POM | yes |
 
-### `duplicate-finder-result.configuration`
+### `configuration` element
+
+Full name: `duplicate-finder-result.configuration`
 
 Contains the plugin configuration as attributes. All available configuration options are present as attributes. All attributes are always present.
 
@@ -105,7 +109,9 @@ Contains the plugin configuration as attributes. All available configuration opt
 
 The `ignoredResourcePattern` list will also contain the deprecated `ignoredResource` elements if they are used in the configuration.
 
-### `duplicate-finder-result.configuration.conflictingDependencies.conflictingDependency`
+### `conflictingDependency` element
+
+Full name: `duplicate-finder-result.configuration.conflictingDependencies.conflictingDependency`
 
 Reflects a configured conflicting dependency from the configuration.
 
@@ -123,7 +129,9 @@ Reflects a configured conflicting dependency from the configuration.
 | `resources` | A list of defined resources from the plugin configuration. |
 | `resourcePatterns` | A list of defined resource patterns from the plugin configuration. |
 
-### `duplicate-finder-result.results.result`
+### `result` element
+
+Full name: `duplicate-finder-result.results.result`
 
 Contains a duplicate finder plugin result. As the plugin will evaluate different classpath settings, there may be more than one result.
 
@@ -143,7 +151,9 @@ Contains a duplicate finder plugin result. As the plugin will evaluate different
 The `classpathElements` element can occur multiple times.
 
 
-### `duplicate-finder-result.results.result.conflicts.conflict`
+### `conflict` element
+
+Full name: `duplicate-finder-result.results.result.conflicts.conflict`
 
 A conflict contains one or more `conflictResult` elements as a list. A conflict has multiple `conflictResult` elements if the same dependencies have multiple conflicts (e.g. two jars contain multiple, different classes with the same name).
 
@@ -152,7 +162,9 @@ A conflict contains one or more `conflictResult` elements as a list. A conflict 
 | `name`         | string | An unique name for a specific conflict. This name is a comma-separated list of the nested `conflictName` element `name` attributes. |
 
 
-### `duplicate-finder-result.results.result.conflicts.conflict.conflictResults.conflictResult`
+### `conflictResult` element
+
+Full name: `duplicate-finder-result.results.result.conflicts.conflict.conflictResults.conflictResult`
 
 A `conflictResult` element contains a single conflict between multiple class path dependencies.
 
@@ -167,7 +179,9 @@ A `conflictResult` element contains a single conflict between multiple class pat
 
 The `conflictResult` element contains a list of `conflictName` elements. 
 
-### `duplicate-finder-result.results.result.conflicts.conflict.conflictResults.conflictResult.conflictNames.conflictName`
+### `conflictName` element
+
+Full name: `duplicate-finder-result.results.result.conflicts.conflict.conflictResults.conflictResult.conflictNames.conflictName`
 
 | Attribute name | Type | Notes |
 | -------------- | -----| ----- |
@@ -179,7 +193,9 @@ This element has either an `artifact` or a `directory` element as nested element
 
 `directory` is an absolute directory path which contains the class or resource in conflict. This is an absolute path which generally is not portable.
 
-### `duplicate-finder-result.results.result.classpathElements`
+### `classpathElements` element
+
+Full name: `duplicate-finder-result.results.result.classpathElements`
 
 Contains a list of `classpathElement` elements.
 
@@ -187,7 +203,9 @@ Contains a list of `classpathElement` elements.
 | -------------- | -----| ----- |
 | `type`         | string | The type of elements listed. Current values are `classes` for classes and `resources` for resources. |
 
-### `duplicate-finder-result.results.result.classpathElements.classpathElement`
+### `classpathElement` element
+
+Full name: `duplicate-finder-result.results.result.classpathElements.classpathElement`
 
 | Attribute name | Type | Notes |
 | -------------- | -----| ----- |
