@@ -10,7 +10,7 @@ The duplicate finder plugin can write its results to a file to allow other tools
 
 There are a number of flags controlling the generation of the result file.
 
-The format of the result file [is documented here]((Result file format).
+The format of the result file [is documented here](Result file format).
 
 ### `useResultFile`
 
