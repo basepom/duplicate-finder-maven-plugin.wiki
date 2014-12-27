@@ -103,6 +103,3 @@ The duplicate-finder plugins supports a number of configuration settings:
 * [Classpath Exceptions](Classpath Exceptions)
 * [Ignoring Dependencies and Resources](Ignoring Dependencies and Resources)
 * [Result file options](Result file options)
-
-* [Default excludes](Default Excludes)
-
