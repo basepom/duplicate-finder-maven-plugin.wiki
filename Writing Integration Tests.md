@@ -125,7 +125,7 @@ findConflictResult(result, count, String ... matches)
 * `count` is the number of expected result elements that match all of the `matches` elements. If omitted, *1* is assumed.
 * `matches` A list of element names that match the test results.
 
-* For the redefined jars, the *Match name* (see below) can be used.
+* For the predefined jars, the *Match name* (see below) can be used.
 * For a match from the local project, the `projectTargetFolder(basedir)` and `projectTargetTestFolder(basedir)` tools can be used.
 
 
