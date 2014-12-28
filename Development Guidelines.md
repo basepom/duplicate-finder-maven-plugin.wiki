@@ -1,5 +1,3 @@
-**We welcome any contribution, bug report or feature request! Thank you for taking time to contribute back.**
-
 Any pull request that contains integration tests to demonstrate the change and unit tests that test the code changes in isolation **will receive preferred treatment**. If no test cases or integration tests are included, pull request may sit dormant for a longer time.
 
 ### Developing code and sending pull requests

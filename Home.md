@@ -8,7 +8,7 @@ This plugin is a friendly fork (same [main authors](Authors)) of the [Ning maven
 
 ## Requirements
 
-The plugins requires Maven 3.x.x and Java 6 or better.
+The plugins requires Apache Maven 3.x.x and Java 6 or better.
 
 ## Goals
 
