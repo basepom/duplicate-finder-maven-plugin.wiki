@@ -4,7 +4,9 @@ Integration tests are executed using the [Maven Invoker Plugin](http://maven.apa
 
 ### Writing an integration test for the duplicate finder plugin
 
-Any integration tests **must** contain at least three files:
+Integration tests are located in the [`src/it`](https://github.com/basepom/duplicate-finder-maven-plugin/tree/master/src/it) folder of the source tree. Any directory that starts with `test-` contains an integration test. All integration tests are always executed as part of the plugin build process.
+
+Any integration test directory **must** contain at least three files:
 
 * `pom.xml` - The project POM, which must inherit from the base POM
 * `invoker.properties` - The goals to invoke and the expected outcome.
