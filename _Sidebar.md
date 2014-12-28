@@ -6,7 +6,7 @@
     * [Result file options](Result file options)
 * [Result file format](Result file format)
 * [Default ignored elements](Default ignored elements)
-* [Authors](AUTHORS)
+* [Authors](Authors)
 
 ---
 
