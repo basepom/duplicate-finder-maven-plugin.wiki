@@ -25,7 +25,7 @@ This feature is very easy to abuse. Please use with care.
 </configuration>
 ```
 
-### Deprecation Information
+### `ignoredResources` deprecation
 
 For backwards compatibility to the old Ning plugin, the
 `<ignoredResources>` element is equivalent to
@@ -40,19 +40,7 @@ the classpath which tend to be duplicates all the time.
 
 These resources are specified as standard Java regular expressions. All patterns are case insensitive.
 
-The default resource ignore list contains:
-
-| Regular expression | Description |
-| ------------------ | ----------- |
-| `^META-INF/.*`     | matches any resource inside a `META-INF` folder in the classpath hierarchy root. Jars store information in `META-INF` and some resources actually must be on the classpath multiple times (e.g. for the Java Service Provider facility). |
-| `^OSGI-INF/.*`     | matches any resource inside an `OSGI-INF` folder in the classpath hierarchy root. OSGi components store their information in this folder. |
-| `^licenses/.*`     | matches any resource inside a `licenses` folder in the classpath hierarchy root. This is a common place for storing component specific license resources which often have the same name. |
-| `.*license(\.txt)?$` | matches any resource ending in `license` or `license.txt`. This is a common name for license resources which tend to get sprinkled all across dependencies. |
-| `.*notice(\.txt)?$` | matches any resource ending in `notice` or `notice.txt`. This is a common name for resources (e.g. in Apache provided jars) which tend to get sprinkled all across dependencies. |
-| `.*readme(\.txt)?$` | matches any resource ending in `readme` or `readme.txt`. This is a common name for component information which tend to get sprinkled all across dependencies. |
-| `.*third-party(\.txt)?$` | matches any resource ending in `third-party` or `third-party.txt`. This is a common name for resources (e.g. in Apache provided jars) which tend to get sprinkled all across dependencies. |
-| `.*package\.html$` | matches any resource ending in `package.html`. The old name of `package-info.java` which tend to get sprinkled across jars and then clash if a package is populated from multiple jars. |
-| `.*overview\.html$` | matches any resource ending in `overview.html`. This is a common name for documentation which tend to get sprinkled all across dependencies. |
+The default resource ignore list [is documented here](Default ignored elements).
 
 Default: **true**
 
