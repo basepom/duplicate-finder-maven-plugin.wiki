@@ -16,8 +16,8 @@ The following local directory names will also always be ignored. Files in these 
 
 | Regular expression | Description |
 | ------------------ | ----------- |
-| ^.git$ | git SCM directory |
-| ^.svn$ | Subversion SCM directory |
-| ^.hg$ | Mercurial SCM directory |
-| ^.bzr$ | Bazaar SCM directory |
+| `^.git$` | git SCM directory |
+| `^.svn$` | Subversion SCM directory |
+| `^.hg$` | Mercurial SCM directory |
+| `^.bzr$` | Bazaar SCM directory |
 
