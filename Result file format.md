@@ -4,6 +4,128 @@ Any reader of a result file **MUST** expect and be able to deal with the documen
 
 The result file version will increment when there is a backwards incompatible change (e.g. a mandatory field gets removed or a new mandatory field gets added). Backwards compatible changes (e.g. adding a new attribute or element that is optional or removing an attribute that is optional) will not change the version number of the file.
 
+```xml
+<?xml version='1.0' encoding='UTF-8'?>
+<duplicate-finder-result version="1">
+    <project artifactId="..." 
+             groupId="..." 
+             version="..." 
+             classifier="..."
+             type="..."/>
+    <configuration skip="..." 
+                   quiet="..." 
+                   checkCompileClasspath="..." 
+                   checkRuntimeClasspath="..." 
+                   checkTestClasspath="..." 
+                   failBuildInCaseOfDifferentContentConflict="..." 
+                   failBuildInCaseOfEqualContentConflict="..." 
+                   failBuildInCaseOfConflict="..." 
+                   printEqualFiles="..." 
+                   preferLocal="..." 
+                   useDefaultResourceIgnoreList="..." 
+                   useResultFile="..." 
+                   resultFileMinClasspathCount="..." 
+                   resultFile="...">
+        <ignoredResourcePatterns>
+            <ignoredResourcePattern>...</ignoredResourcePattern>
+            ...
+        </ignoredResourcePatterns>
+        <conflictingDependencies>
+            <conflictingDependency currentProject="..." 
+                                   currentProjectIncluded="..." 
+                                   wildcard="...">
+                <dependencies>
+                    <dependency artifactId="..." 
+                                groupId="..." 
+                                version="..."
+                                versionRange="..."
+                                classifier="..."
+                                type="..."/>
+                    ...
+                </dependencies>
+                <packages>
+                    <package>...</package>
+                    ...
+                </packages>
+                <classes>
+                    <class>...</class>
+                    ...
+                </classes>
+                <resources>
+                    <resource>...</resource>
+                    ...
+                </resources>
+                <resourcePatterns>
+                    <resourcePattern>...</resourcePattern>
+                    ...
+                </resourcePatterns>
+            </conflictingDependency>
+            ...
+        </conflictingDependencies>
+        <ignoredDependencies>
+            <dependency artifactId="..." 
+                        groupId="..." 
+                        version="..."
+                        versionRange="..."
+                        classifier="..."
+                        type="..."/>
+            ... 
+        </ignoredDependencies>
+    </configuration>
+    <results>
+        <result name=".."
+                conflictState="..."
+                failed="...">
+            <conflicts>
+                <conflict name="...">
+                    <conflictResults>
+                        <conflictResult name="..." 
+                                        type="..." 
+                                        excepted="..." 
+                                        failed="..." 
+                                        printed="..." 
+                                        conflictState="...">
+                            <conflictNames>
+                                <conflictName name="...">
+                                    <artifact artifactId="..." 
+                                              groupId="..."
+                                              version="..." 
+                                              versionRange="..."
+                                              classifier="..."
+                                              type="..."/>
+                                </conflictName>
+                                <conflictName name="...">
+                                    <directory>...</directory>
+                                </conflictName>
+                                ...
+                            </conflictNames>
+                        </conflictResult>
+                        ...
+                    </conflictResults>
+                </conflict>
+                ...
+            </conflicts>
+            <ignoredResourcePatterns>
+                <ignoredResourcePattern>...</ignoredResourcePattern>
+                ...
+            </ignoredResourcePatterns>
+            <ignoredDirectoryPatterns>
+                <ignoredDirectoryPattern>...</ignoredDirectoryPattern>
+                ...
+            </ignoredDirectoryPatterns>
+            <classpathElements type="...">
+                <classpathElement name="...">
+                    <file>...</file>
+                    ...
+                </classpathElement>
+                ...
+            </classpathElements>
+            ...
+        </result>
+    </results>
+</duplicate-finder-result>
+```
+
 ### Conventions
 
 #### Lists of elements
