@@ -42,7 +42,7 @@ These resources are specified as standard Java regular expressions. All patterns
 
 The default resource ignore list [is documented here](Default ignored elements).
 
-Maven command line property: ``duplicate-finder.useDefaultResourceIgnoreList` (**Plugin version 1.1.1+**)
+Maven command line property: `duplicate-finder.useDefaultResourceIgnoreList` (**Plugin version 1.1.1+**)
 
 Default: **true**
 
