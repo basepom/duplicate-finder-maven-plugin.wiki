@@ -12,6 +12,8 @@
 * Mickaël Tricot (@mickaeltr)
 * Steven Schlansker (@stevenschlansker)
 * Tim Williamson (@twilliamson)
+* @camshoff
+* @jakub-bochenski
 
 ---
 
