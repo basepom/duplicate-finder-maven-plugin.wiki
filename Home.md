@@ -8,9 +8,9 @@ This plugin is a friendly fork (same [main authors](Authors)) of the [Ning maven
 
 ## Requirements
 
-The plugins requires Apache Maven 3.x.x. 
+The plugins requires Apache Maven 3.x.x.
 
-Any version up to 1.2.0 will run with Java 6 or better. Starting with version 1.2.0, Java 7 or better is _required!_ 
+Any version up to 1.2.0 will run with Java 6 or better. Starting with version 1.2.0, Java 7 or better is _required!_
 
 ## Goals
 
@@ -53,10 +53,24 @@ The duplicate-finder plugins supports a number of configuration settings:
                 <useResultFile>true</useResultFile>
                 <resultFileMinClasspathCount>2</resultFileMinClasspathCount>
                 <resultFile>${project.build.directory}/duplicate-finder-result.xml</resultFile>
+
+                <!-- Version 1.1.1+ -->
+                <includeBootClasspath>false</includeBootClasspath>
+                <bootClasspathProperty>sun.boot.class.path</bootClasspathProperty>
+                <!-- Version 1.1.1+ -->
+
+                <!-- Version 1.2.0+ -->
                 <includePomProjects>false</includePomProjects>
+                <!-- Version 1.2.0+ -->
+
                 <exceptions>
                     <exception>
                         <currentProject>false</currentProject>
+
+                        <!-- Version 1.1.1+ -->
+                        <bootClasspath>false</bootClasspath>
+                        <!-- Version 1.1.1+ -->
+
                         <conflictingDependencies>
                             <dependency>
                                 <artifactId>...</artifactId>

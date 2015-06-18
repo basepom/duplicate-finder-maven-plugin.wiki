@@ -7,36 +7,38 @@ The result file version will increment when there is a backwards incompatible ch
 ```xml
 <?xml version='1.0' encoding='UTF-8'?>
 <duplicate-finder-result version="1">
-    <project artifactId="..." 
-             groupId="..." 
-             version="..." 
+    <project artifactId="..."
+             groupId="..."
+             version="..."
              classifier="..."
              type="..."/>
-    <configuration skip="..." 
-                   quiet="..." 
-                   checkCompileClasspath="..." 
-                   checkRuntimeClasspath="..." 
-                   checkTestClasspath="..." 
-                   failBuildInCaseOfDifferentContentConflict="..." 
-                   failBuildInCaseOfEqualContentConflict="..." 
-                   failBuildInCaseOfConflict="..." 
-                   printEqualFiles="..." 
-                   preferLocal="..." 
-                   useDefaultResourceIgnoreList="..." 
-                   useResultFile="..." 
-                   resultFileMinClasspathCount="..." 
-                   resultFile="...">
+    <configuration skip="..."
+                   quiet="..."
+                   checkCompileClasspath="..."
+                   checkRuntimeClasspath="..."
+                   checkTestClasspath="..."
+                   failBuildInCaseOfDifferentContentConflict="..."
+                   failBuildInCaseOfEqualContentConflict="..."
+                   failBuildInCaseOfConflict="..."
+                   printEqualFiles="..."
+                   preferLocal="..."
+                   useDefaultResourceIgnoreList="..."
+                   useResultFile="..."
+                   resultFileMinClasspathCount="..."
+                   resultFile="..."
+                   includeBootClasspath="..."
+                   bootClasspathProperty="...>
         <ignoredResourcePatterns>
             <ignoredResourcePattern>...</ignoredResourcePattern>
             ...
         </ignoredResourcePatterns>
         <conflictingDependencies>
-            <conflictingDependency currentProject="..." 
-                                   currentProjectIncluded="..." 
+            <conflictingDependency currentProject="..."
+                                   currentProjectIncluded="..."
                                    wildcard="...">
                 <dependencies>
-                    <dependency artifactId="..." 
-                                groupId="..." 
+                    <dependency artifactId="..."
+                                groupId="..."
                                 version="..."
                                 versionRange="..."
                                 classifier="..."
@@ -63,13 +65,13 @@ The result file version will increment when there is a backwards incompatible ch
             ...
         </conflictingDependencies>
         <ignoredDependencies>
-            <dependency artifactId="..." 
-                        groupId="..." 
+            <dependency artifactId="..."
+                        groupId="..."
                         version="..."
                         versionRange="..."
                         classifier="..."
                         type="..."/>
-            ... 
+            ...
         </ignoredDependencies>
     </configuration>
     <results>
@@ -79,17 +81,17 @@ The result file version will increment when there is a backwards incompatible ch
             <conflicts>
                 <conflict name="...">
                     <conflictResults>
-                        <conflictResult name="..." 
-                                        type="..." 
-                                        excepted="..." 
-                                        failed="..." 
-                                        printed="..." 
+                        <conflictResult name="..."
+                                        type="..."
+                                        excepted="..."
+                                        failed="..."
+                                        printed="..."
                                         conflictState="...">
                             <conflictNames>
                                 <conflictName name="...">
-                                    <artifact artifactId="..." 
+                                    <artifact artifactId="..."
                                               groupId="..."
-                                              version="..." 
+                                              version="..."
                                               versionRange="..."
                                               classifier="..."
                                               type="..."/>
@@ -222,6 +224,8 @@ Contains the plugin configuration as attributes. All available configuration opt
 | `useResultFile` | boolean | always `true` |
 | `resultFileMinClasspathCount` | integer | |
 | `resultFile` | string | |
+| `includeBootClasspath` | boolean | ** Plugin version 1.1.1 + ** |
+| `bootClasspathProperty` | string | ** Plugin version 1.1.1 + ** |
 
 | Child element name | Function |
 | ------------------ | -------- |
@@ -299,7 +303,7 @@ A `conflictResult` element contains a single conflict between multiple class pat
 | `printed` | boolean | `true` if this conflict was reported as part of the plugin output. |
 | `conflictState` | string | The type of conflict. Can be `content-different` or `content-equal`. |
 
-The `conflictResult` element contains a list of `conflictName` elements. 
+The `conflictResult` element contains a list of `conflictName` elements.
 
 ### `conflictName` element
 
@@ -308,12 +312,15 @@ Full name: `duplicate-finder-result.results.result.conflicts.conflict.conflictRe
 | Attribute name | Type | Notes |
 | -------------- | -----| ----- |
 | `name` | string | An unique name for this specific `conflictName` element. |
+| `artifact` | boolean | ** Plugin version 1.1.1+ ** True if the element has a nested `artifact` element. |
+| `localFolder` | boolean | ** Plugin version 1.1.1+ ** True if the element represents a local project folder. It has either a nested `directory` or `file` element. |
+| `bootClasspathElement` | boolean | ** Plugin version 1.1.1+ ** True if the element represents an element from the boot classpath. It has either a nested `directory` or `file` element. |
 
-This element has either an `artifact` or a `directory` element as nested element.
+This element has one of the following elements nested:
 
-`artifact` describes a classpath artifact which contains the class or resource in conflict. Its attributes are identical to a `dependency` element.
-
-`directory` is an absolute directory path which contains the class or resource in conflict. This is an absolute path which generally is not portable.
+* `artifact` describes a classpath artifact which contains the class or resource in conflict. Its attributes are identical to a `dependency` element.
+* `directory` is an absolute directory path which contains the class or resource in conflict. This is an absolute path which generally is not portable.
+* `file` is an absolute file path which contains the class or resource in conflict. This is an absolute path which generally is not portable.
 
 ### `classpathElements` element
 

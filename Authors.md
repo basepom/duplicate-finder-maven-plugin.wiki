@@ -19,7 +19,7 @@
 
 ## Acknowledgements
 
-Derived from the maven-duplicate-finder-plugin 
+Derived from the maven-duplicate-finder-plugin
 
 Copyright (C) 2010 Ning, Inc., licensed under the Apache License v2.0.
 
