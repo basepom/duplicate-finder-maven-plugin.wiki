@@ -12,6 +12,7 @@ These options control aspects of the plugin execution.
     <failBuildInCaseOfConflict>false</failBuildInCaseOfConflict>
     <printEqualFiles>false</printEqualFiles>
     <preferLocal>true</preferLocal>
+    <includePomProjects>false</includePomProjects>
 </configuration>
 ```
 
@@ -121,3 +122,10 @@ Maven command line property: `duplicate-finder.preferLocal` (**Plugin version 1.
 
 Default: **true**
 
+### `includePomProjects`
+
+**This option only exists in plugin version 1.2.0 and newer.**
+
+By default, any projects that uses `pom` packaging is skipped. When setting this configuration option to `true`, POM projects will also be checked.
+
+Maven command line property: `duplicate-finder.includePomProjects`.
