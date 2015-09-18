@@ -116,15 +116,15 @@ Default: **false**
 
 ### `preferLocal`
 
-This element is only relevant for multi-module builds. If it is set to **true**, 
+This element is only relevant for multi-module builds. If it is set to **true**,
 the plugin will prefer the local sub-modules (using their `target/classes` and
-`target/test-classes` folders) in the current build over matching artifacts 
+`target/test-classes` folders) in the current build over matching artifacts
 from the local or remote artifact repository.
 
 This is almost always the preferred setting because it ensures that
 the latest (current) build of other sub-modules is checked. The only
 real use case for setting this flag to `false` is when building each
-sub-module separately (not using the full multi-module build) and 
+sub-module separately (not using the full multi-module build) and
 installing the resulting artifacts into the local repository.
 
 Maven command line property: `duplicate-finder.preferLocal` (**Plugin version 1.1.1+**)
