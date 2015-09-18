@@ -2,7 +2,10 @@ Any pull request that contains integration tests to demonstrate the change and u
 
 ### Building
 
-To ensure maximum compatibility of the plugin, the [Maven toolchains plugin](https://maven.apache.org/plugins/maven-toolchains-plugin/) is used. This requires a JDK 7 installed on the host to build, even if the JDK to run Maven is JDK 8 or better. In addition, a `~/.m2/toolchains.xml` file must exist on the local system (as described in the [Guide to using toolchains](https://maven.apache.org/guides/mini/guide-using-toolchains.html)).
+Building the plugin requires a JDK7 installed, even if JDK8 or better is the default JDK on the system. It will build explicitly against the JDK7 class library to ensure that the resulting code will execute on any JDK7 or better.
+
+* _Before plugin version 1.3.0_ An environment variable `JAVA7_HOME` must be set before running the build which points at the JDK7 installation. If this variable is not set, the build will fail.
+* _Plugin version 1.3.0 and above_ The [Maven toolchains plugin](https://maven.apache.org/plugins/maven-toolchains-plugin/) is used. A `~/.m2/toolchains.xml` file must exist on the local system (as described in the [Guide to using toolchains](https://maven.apache.org/guides/mini/guide-using-toolchains.html)).
 
 ### Developing code and sending pull requests
 
