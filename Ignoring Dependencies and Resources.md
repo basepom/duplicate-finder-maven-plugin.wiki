@@ -53,6 +53,8 @@ Default: **true**
 
 #### `useDefaultClassIgnoreList` flag
 
+**Available in plugin version 1.2.1 and later.**
+
 By default, the duplicate finder plugin ignores a set of classes on
 the classpath which tend to be duplicates all the time.
 
@@ -60,7 +62,7 @@ These resources are specified as standard Java regular expressions. All patterns
 
 The default resource ignore list [is documented here](Default ignored elements).
 
-Maven command line property: `duplicate-finder.useDefaultClassIgnoreList` (**Plugin version 1.2.1+**)
+Maven command line property: `duplicate-finder.useDefaultClassIgnoreList`
 
 Default: **true**
 
@@ -104,6 +106,8 @@ Ignore all log4j and logback configuration resources:
 
 
 #### `ignoredClassPatterns` for global resource exclusion
+
+**Available in plugin version 1.2.1 and later.**
 
 The `ignoredClassPatterns` element lists standard Java regular expression patterns that are excluded from the duplicate check. All patterns are treated as case insensitive.
 
