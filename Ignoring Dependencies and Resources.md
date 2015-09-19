@@ -66,8 +66,6 @@ Maven command line property: `duplicate-finder.useDefaultClassIgnoreList`
 
 Default: **true**
 
-**Warning!** Setting this element to `false` will result in a significant number of false positives.
-
 #### `ignoredResourcePatterns` for global resource exclusion
 
 The `ignoredResourcePatterns` element lists standard Java regular expression patterns that are excluded from the duplicate check. All patterns are treated as case insensitive.

@@ -13,6 +13,7 @@ The duplicate finder plugin ignores the following classpath elements by default 
 | `.*overview\.html$` | matches any resource ending in `overview.html`. This is a common name for documentation which tend to get sprinkled all across dependencies. |
 
 The duplicate finder plugin ignores the following classpath classes by default unless the `useDefaultClassIgnoreList` flag is set to `false`.
+
 | Regular expression | Description |
 | ------------------ | ----------- |
 | `^.*\$/.*`     | matches Java Inner Classes. Before plugin version 1.2.1, this match was implicit and could not be turned off. |
