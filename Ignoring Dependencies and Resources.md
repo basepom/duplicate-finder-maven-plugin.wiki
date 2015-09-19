@@ -34,7 +34,7 @@ For backwards compatibility to the old Ning plugin, the
 `<ignoredResources>` element is equivalent to
 `<ignoredResourcePatterns>`. The plugin will print a warning if the
 old element is used. The `<ignoredResources>` element will be removed
-with the release of version **1.2.0** of the plugin.
+with the release of version **1.3.0** of the plugin.
 
 #### `useDefaultResourceIgnoreList` flag
 
