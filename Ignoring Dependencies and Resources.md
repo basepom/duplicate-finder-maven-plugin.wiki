@@ -60,7 +60,7 @@ the classpath which tend to be duplicates all the time.
 
 These resources are specified as standard Java regular expressions. All patterns are case insensitive.
 
-The default resource ignore list [is documented here](Default ignored elements).
+The default class ignore list [is documented here](Default ignored elements).
 
 Maven command line property: `duplicate-finder.useDefaultClassIgnoreList`
 
