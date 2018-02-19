@@ -98,8 +98,7 @@ Default: **false**
 
 ### `failBuildInCaseOfConflict`
 
-Fail the build if any class or resource on the classpath is duplicate
-and their SHA256 hash is different.
+Fail the build if any class or resource on the classpath is duplicate, regardless of the SHA256 checksum.
 
 Maven command line property: `duplicate-finder.failBuildInCaseOfConflict` (**Plugin version 1.1.1+**)
 
