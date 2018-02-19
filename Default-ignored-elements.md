@@ -17,6 +17,7 @@ The duplicate finder plugin ignores the following classes by default unless the 
 | Regular expression | Description |
 | ------------------ | ----------- |
 | `^.*\$/.*`     | matches Java inner and nested classes. Before plugin version 1.2.1, this match was implicit and could not be turned off. |
+| `module-info` | JDK 9 module-info class. **Plugin version 1.3.0+** |
 
 The following local directory names will also always be ignored. Files in these directory are never checked or touched by the plugins:
 
