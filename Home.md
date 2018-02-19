@@ -128,7 +128,7 @@ The duplicate-finder plugins supports a number of configuration settings:
 </build>
 ```
 
-* [Simple configuration options](Simple Options)
-* [Classpath Exceptions](Classpath Exceptions)
-* [Ignoring Dependencies and Resources](Ignoring Dependencies and Resources)
-* [Result file options](Result file options)
+* [Simple configuration options](Simple%20Options)
+* [Classpath Exceptions](Classpath%20Exceptions)
+* [Ignoring Dependencies and Resources](Ignoring%20Dependencies%20and%20Resources)
+* [Result file options](Result%20file%20options)
