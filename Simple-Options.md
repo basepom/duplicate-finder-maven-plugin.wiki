@@ -142,6 +142,8 @@ Maven command line property: `duplicate-finder.includeBootClasspath`
 
 Default: **false**
 
+**Warning! This option no longer works in JDK9+ because of changes in the classpath mechanism in JDK9. A warning was added in version 1.3.0+.**
+
 ### `bootClasspathProperty`
 
 **Available in plugin version 1.1.1 and later.**
