@@ -10,7 +10,11 @@ This plugin is a friendly fork (same [main authors](Authors)) of the [Ning maven
 
 The plugins requires Apache Maven 3.x.x.
 
-Any version up to 1.2.0 will run with Java 6 or better. Starting with version 1.2.0, Java 7 or better is _required!_
+Any version up to 1.2.0 will run with Java 6 or better.
+
+Starting with version 1.2.0, Java 7 or better is _required!_
+
+Starting with version 1.3.0, Java 8 or better is _required!_
 
 ## Goals
 
