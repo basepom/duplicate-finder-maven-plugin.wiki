@@ -22,19 +22,8 @@ This feature is very easy to abuse. Please use with care.
             <classifier>...</classifier>
         </dependency>
     </ignoredDependencies>
-    <ignoredResources>
-        <ignoredResource>...</ignoredResource>
-    </ignoredResources>
 </configuration>
 ```
-
-### `ignoredResources` deprecation
-
-For backwards compatibility to the old Ning plugin, the
-`<ignoredResources>` element is equivalent to
-`<ignoredResourcePatterns>`. The plugin will print a warning if the
-old element is used. The `<ignoredResources>` element will be removed
-with the release of version **1.3.0** of the plugin.
 
 #### `useDefaultResourceIgnoreList` flag
 
@@ -138,7 +127,7 @@ Ignore all classes that aren't from my company:
 </configuration>
 ```
 
-#### `ignoreDependencies` for global dependency exclusion
+#### `ignoredDependencies` for global dependency exclusion
 
 Sometimes, a dependency is hopeless. It may drag in a large number of
 duplicates or it may not have been written to any given standard. For
@@ -157,7 +146,7 @@ check. Usually, these dependencies are also in a non-standard scope
   [`NoClassDefFoundError`](http://docs.oracle.com/javase/8/docs/api/java/lang/NoClassDefFoundError.html))
   problems.
 
-The `ignoreDependencies` section contains [`dependency`](Describing
+The `ignoredDependencies` section contains [`dependency`](Describing
 Dependencies) elements. Each `dependency` can be fully or partially
 defined.
 
