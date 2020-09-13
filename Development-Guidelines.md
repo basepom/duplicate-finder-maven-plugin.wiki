@@ -2,10 +2,12 @@ Any pull request that contains integration tests to demonstrate the change and u
 
 ### Building
 
-Building the plugin requires a JDK7 installed, even if JDK8 or better is the default JDK on the system. It will build explicitly against the JDK7 class library to ensure that the resulting code will execute on any JDK7 or better.
+**Starting with 1.5.x**, building the plugin requires a JDK9+ (JDK11 or a newer LTS version is strongly preferred) installed. It will build using the Java 8 release profile to ensure that the resulting code will execute on any JDK8 or better.
+
+#### Building older versions:
 
 * _Before plugin version 1.3.0_ An environment variable `JAVA7_HOME` must be set before running the build which points at the JDK7 installation. If this variable is not set, the build will fail.
-* _Plugin version 1.3.0 and above_ The [Maven toolchains plugin](https://maven.apache.org/plugins/maven-toolchains-plugin/) is used. A `~/.m2/toolchains.xml` file must exist on the local system (as described in the [Guide to using toolchains](https://maven.apache.org/guides/mini/guide-using-toolchains.html)).
+* _Plugin version 1.3.x and 1.4.x_ The [Maven toolchains plugin](https://maven.apache.org/plugins/maven-toolchains-plugin/) is used. A `~/.m2/toolchains.xml` file must exist on the local system (as described in the [Guide to using toolchains](https://maven.apache.org/guides/mini/guide-using-toolchains.html)).
 
 ### Developing code and sending pull requests
 
@@ -17,3 +19,17 @@ Building the plugin requires a JDK7 installed, even if JDK8 or better is the def
 
 The duplicate finder plugin contains a comprehensive [integration test suite](Writing Integration Tests) to ensure its behavior and catch possible regressions. Any significant code change, feature addition or fix **must** come with a test that fails before the change is applied and passes afterwards.
 
+#### Running integration tests
+
+For JDK 8, JDK 11 and JDK 14, specific integration test profiles exist. Note that the code base must still be compiled with JDK9+, the test suites should be run on JDK 8, 11 or 14 respectively:
+
+```
+JDK 8: 
+% ./mvnw -Pit-jdk8 invoker:integration-test invoker:verify
+
+JDK 11: 
+% ./mvnw -Pit-jdk11 invoker:integration-test invoker:verify
+
+JDK 14: 
+% ./mvnw -Pit-jdk14 invoker:integration-test invoker:verify
+```
