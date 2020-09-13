@@ -4,6 +4,21 @@ Any pull request that contains integration tests to demonstrate the change and u
 
 **Starting with 1.5.x**, building the plugin requires a JDK9+ (JDK11 or a newer LTS version is strongly preferred) installed. It will build using the Java 8 release profile to ensure that the resulting code will execute on any JDK8 or better.
 
+The source code contains a maven wrapper which will download and use the right version of maven to build. 
+
+```
+Install snapshot locally:
+% ./mvnw clean install
+
+Deploy snapshot to OSS:
+% ./mvnw clean deploy
+
+Release new version:
+% ./mvnw clean release:clean release:prepare release:perform
+```
+
+The last two actions require admin access to the org.basepom repository on oss.sonatype.org.
+
 #### Building older versions:
 
 * _Before plugin version 1.3.0_ An environment variable `JAVA7_HOME` must be set before running the build which points at the JDK7 installation. If this variable is not set, the build will fail.
